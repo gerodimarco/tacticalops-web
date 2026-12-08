@@ -26,9 +26,8 @@ export const FIREARMS = [
 export const PACKS = [
   { name: "Pistolero", items: [["pistola", 25]], img: "/images/packs/pistolero.jpg", alt: "Pistola 9 mm con munición, cargador y protección auditiva sobre la mesa de tiro" },
   { name: "Brechero", items: [["pistola", 25], ["escopeta", 12]], img: "/images/packs/brechero.png", alt: "Escopeta y pistola 9 mm sobre una mesa de tiro", useWebp: false },
-  { name: "Especialista", items: [["carabina", 50], ["escopeta", 12]], img: "/images/packs/armas-largas.jpg", alt: "Escopeta y carabina .22 con munición y protección auditiva sobre la mesa de tiro" },
-  { name: "Operador", items: [["pistola", 25], ["carabina", 50]], img: "/images/packs/operador.jpg", alt: "Carabina .22 con mira roja y pistola 9 mm con munición y protección auditiva" },
-  { name: "Elite", items: [["pistola", 25], ["carabina", 50], ["escopeta", 12]], img: "/images/packs/elite.jpg", alt: "Escopeta, carabina .22 y pistola 9 mm con munición y equipo de protección" }
+  { name: "Operador", items: [["pistola", 25], ["carabina", 25]], img: "/images/packs/operador.jpg", alt: "Carabina .22 con mira roja y pistola 9 mm con munición y protección auditiva" },
+  { name: "Elite", items: [["pistola", 25], ["carabina", 25], ["escopeta", 12]], img: "/images/packs/elite.jpg", alt: "Escopeta, carabina .22 y pistola 9 mm con munición y equipo de protección" }
 ];
 export const ACTIVITIES = [
   {
@@ -118,6 +117,66 @@ export const FAQ = [
 ];
 
 export const PHOTOS = [
+  [
+    "/images/experiencias/24.jpg",
+    "Participantes escuchando una charla de instrucción en la pedana"
+  ],
+  [
+    "/images/experiencias/25.jpg",
+    "Participantes e instructores reunidos en la pedana"
+  ],
+  [
+    "/images/experiencias/26.jpg",
+    "Grupo de participantes e instructores junto a la bandera de Tactical Ops"
+  ],
+  [
+    "/images/experiencias/27.jpg",
+    "Instructores posando juntos al aire libre después de la práctica"
+  ],
+  [
+    "/images/experiencias/28.jpg",
+    "Participante junto a su blanco de tiro"
+  ],
+  [
+    "/images/experiencias/29.jpg",
+    "Participante junto a su blanco de tiro"
+  ],
+  [
+    "/images/experiencias/30.jpg",
+    "Participante junto a su blanco de tiro"
+  ],
+  [
+    "/images/experiencias/31.jpg",
+    "Participante junto a su blanco de tiro"
+  ],
+  [
+    "/images/experiencias/32.jpg",
+    "Participante junto a su blanco de tiro"
+  ],
+  [
+    "/images/experiencias/33.jpg",
+    "Dos participantes junto a sus blancos de tiro"
+  ],
+  [
+    "/images/experiencias/34.jpg",
+    "Grupo sosteniendo la bandera de Tactical Ops en la pedana"
+  ],
+  [
+    "/images/experiencias/35.jpg",
+    "Participante con protección auditiva junto a su blanco de tiro"
+  ],
+  [
+    "/images/experiencias/36.jpg",
+    "Joven participante junto a su blanco de tiro"
+  ],
+  [
+    "/images/experiencias/37.jpg",
+    "Participante mostrando su blanco de tiro"
+  ],
+  [
+    "/images/experiencias/38.jpg",
+    "Participante junto a su blanco de tiro al aire libre"
+  ],
   [
     "/images/experiencias/01.jpg",
     "Alumnos disparando pistolas en la pedana"
